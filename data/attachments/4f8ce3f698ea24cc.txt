@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/f2b177f0-5f14-4323-bfcf-e3e78dfb6f75' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjAxLjc2MDg4MSIsInVzZXJfaWQiOiI2Y2FmMTE3Ny1iOWMxLTQwN2MtOWRlMC1mZGExMzQ2MmFmODgifQ.nveYWKX-MuBQy1l2hRcmLcfy2WkP4A_mKbKbMgEVXt4' \
+  -H 'content-length: 35' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Firm instead join wife."}'

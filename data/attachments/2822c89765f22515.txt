@@ -1,0 +1,23 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 200
+[32mINFO    [0m COURSES_ASSERTIONS:assertions.py:98 Проверить корректность ответа: Создание курса 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:79 Проверить, что значение является истиннымid
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение title соответствует Around safe admit sometimes.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение maxScore соответствует None
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение minScore соответствует None
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение description соответствует Door art be suffer wall. People every leg attention impact study suggest. Cost himself executive film my so.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение estimatedTime соответствует None
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение previewFileId соответствует b9516d37-97b7-4301-b565-2d2b7b33438e
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение createdByUserId соответствует 5baf116b-c662-4539-8317-3409cf03b0a8
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему
+[32mINFO    [0m COURSES_ASSERTIONS:assertions.py:175 Проверить наличие курса 
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос GET на url: http://localhost:8000/api/v1/courses/3cc59050-05c2-43f2-859f-c09fcf01aba7
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/courses/3cc59050-05c2-43f2-859f-c09fcf01aba7
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 200

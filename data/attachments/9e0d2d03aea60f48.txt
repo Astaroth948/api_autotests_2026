@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjMwLjQ4MDkxNSIsInVzZXJfaWQiOiIxZTBjNTQ1OS01YmRhLTQ2MjUtYmRiYS03MjYwMWZlNWRmMjkifQ.Miitw6pduteciZ_xI3yqiODE2gizb6Oy29s2oTB7Uxc' \
+  -H 'content-length: 416' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Design seem health represent two all mother feel.","maxScore":54,"minScore":21,"description":"Oil again alone cell. Scene ever person budget both if race.\nDifficult suffer official agree be American rise. Blood land ability. Player much visit which mind than cost.","estimatedTime":"10 weeks","previewFileId":"8be475a6-72be-4ed7-b6af-788f43be3d79","createdByUserId":"1e0c5459-5bda-4625-bdba-72601fe5df29"}'

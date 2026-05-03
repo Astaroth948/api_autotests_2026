@@ -1,0 +1,17 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос PATCH на url: http://localhost:8000/api/v1/exercises/incorrect-course-id
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 422 Unprocessable Content от url: http://localhost:8000/api/v1/exercises/incorrect-course-id
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 422
+[32mINFO    [0m UUID_ERRORS_ASSERTIONS:uuid.py:63 Проверить ответ ошибки: Некорректное значение exercise_id
+[32mINFO    [0m VALIDATION_ERRORS_ASSERTIONS:validation.py:44 Проверить ответ ошибки: Ошибка валидации
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:96 Проверить, что значение длины "detail"соответствует 1
+[32mINFO    [0m VALIDATION_ERRORS_ASSERTIONS:validation.py:27 Проверить Ошибку валидации
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение type соответствует uuid_parsing
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение input соответствует incorrect-course-id
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение ctx соответствует {'error': <ValidationErrorReason.INCORRECT_UUID: 'invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `i` at 1'>}
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение msg соответствует Input should be a valid UUID, invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `i` at 1
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение loc соответствует ['path', 'exercise_id']
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему

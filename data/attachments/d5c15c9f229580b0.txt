@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/users/dd0c9001-c5dc-4a64-9625-c5e4d826a902' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAyOjQzLjcwODE3OSIsInVzZXJfaWQiOiJkZDBjOTAwMS1jNWRjLTRhNjQtOTYyNS1jNWU0ZDgyNmE5MDIifQ.L5AmvMW8svThUUbPhi6exDtrvQIdMxF-sNlOhjUWUGw' \
+  -H 'content-length: 336' \
+  -H 'content-type: application/json' \
+  -d '{"email":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff@ggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg.ggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg.ggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg.com","lastName":"Reynolds","firstName":"Tiffany","middleName":"Anna"}'

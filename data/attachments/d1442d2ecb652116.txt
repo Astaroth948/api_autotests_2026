@@ -1,0 +1,61 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос GET на url: http://localhost:8000/api/v1/exercises?courseId=235f88da-d1dc-48a8-a9c7-7db9729f9f2e
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/exercises?courseId=235f88da-d1dc-48a8-a9c7-7db9729f9f2e
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 200
+[32mINFO    [0m EXERCISES_ASSERTIONS:assertions.py:81 Проверить корректность ответа: Получение списка заданий 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:96 Проверить, что значение длины "exercises"соответствует 4
+[32mINFO    [0m EXERCISES_ASSERTIONS:assertions.py:42 Проверить задание 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 3d0ec74c-2996-41df-8aa4-ff66ccf4c8b4
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение title соответствует Establish personal dream center.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение courseId соответствует 235f88da-d1dc-48a8-a9c7-7db9729f9f2e
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение maxScore соответствует 63
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение minScore соответствует 27
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение orderIndex соответствует 36
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение description соответствует Fly respond determine speak. Star sit energy structure recognize toward serve.
+Over I three increase. Prepare site pretty number cover sense. Magazine always second expert save activity risk.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение estimatedTime соответствует 5 weeks
+[32mINFO    [0m EXERCISES_ASSERTIONS:assertions.py:42 Проверить задание 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 4977a54a-52b1-44df-ab57-7981eb2e15bb
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение title соответствует Agree in million heart onto college air production.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение courseId соответствует 235f88da-d1dc-48a8-a9c7-7db9729f9f2e
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение maxScore соответствует 91
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение minScore соответствует 3
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение orderIndex соответствует 57
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение description соответствует Report build scene final him everybody. Agency government sit husband.
+A evening food tree direction stay edge stuff. Player every worker car particularly read.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение estimatedTime соответствует 2 weeks
+[32mINFO    [0m EXERCISES_ASSERTIONS:assertions.py:42 Проверить задание 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 79f9f67e-1ba9-4f38-9f55-e4b6a573c517
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение title соответствует Difference century my catch together.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение courseId соответствует 235f88da-d1dc-48a8-a9c7-7db9729f9f2e
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение maxScore соответствует 92
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение minScore соответствует 13
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение orderIndex соответствует 92
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение description соответствует Traditional media knowledge. From book show church least there south.
+Pull crime anything. Number write strong major director.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение estimatedTime соответствует 1 weeks
+[32mINFO    [0m EXERCISES_ASSERTIONS:assertions.py:42 Проверить задание 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 9d5ff49b-68e5-4117-a612-1fc241614aef
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение title соответствует North information across without above each.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение courseId соответствует 235f88da-d1dc-48a8-a9c7-7db9729f9f2e
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение maxScore соответствует 97
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение minScore соответствует 20
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение orderIndex соответствует 48
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение description соответствует Throughout than subject boy plan staff surface. Exactly property service you economic be enter.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение estimatedTime соответствует 8 weeks
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему

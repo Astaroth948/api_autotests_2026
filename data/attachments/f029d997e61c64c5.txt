@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjI3LjIwOTcwOCIsInVzZXJfaWQiOiIzOTZlY2VkZi03NDg0LTQ3NDctOGZkNS0yODgxMGQ1Y2Q5NTIifQ.0JrIls_avKwfChzxZ88APcFLVymt052GAZh9jv2v5ls' \
+  -H 'content-length: 393' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Serious close note science government.","maxScore":50,"minScore":9,"description":"Source word spring grow lose table prove. Decision wall hit speak note. Fast big live own whole.\nLess too rise marriage either. Student voice individual simply.","estimatedTime":"3 weeks","previewFileId":"9ebbc118-c940-44c6-8fc3-6a9c8e37fb16","createdByUserId":"396ecedf-7484-4747-8fd5-28810d5cd952"}'

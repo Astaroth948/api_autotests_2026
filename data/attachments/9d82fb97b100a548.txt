@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjU0Ljk5ODczMiIsInVzZXJfaWQiOiJjZWRhY2QzMC1jNmQ3LTQyYTAtYWM4ZS1hNjA5MDAzZmZiNTEifQ.CVPMvy6QH9qTS5xMffkKhok09FeNuK4vLK-v0S_oXMc' \
+  -H 'content-length: 469' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Attention course candidate serious.","maxScore":51,"minScore":11,"description":"Particularly computer laugh certain apply. Bill where station affect nature present blue. Daughter although audience.\nExpect together in rich. Fly economic sea he discussion. Mention cause east.","estimatedTime":"fffffffffffffffffffffffffffffffffffffffffffffffffff","previewFileId":"ae84cb97-15a7-4c34-a1a1-57c4694b44cc","createdByUserId":"cedacd30-c6d7-42a0-ac8e-a609003ffb51"}'

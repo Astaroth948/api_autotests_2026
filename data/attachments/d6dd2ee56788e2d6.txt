@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjUzLjYwMTE0MyIsInVzZXJfaWQiOiJkYjFmNWQ5Mi0zY2Y3LTRiMGItYjUxNS03Yjk2NjU2MGRkODYifQ.AJfmR2NVMBVOfSGr0Ixg1ym6trXOm1OrpdfXQBeh5yU' \
+  -H 'content-length: 415' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Congress just walk a general.","maxScore":97,"minScore":7,"description":"Its explain personal necessary. Leader worry standard then.\nKnowledge between deal indeed.\nEstablish together growth star nature product. Authority be stay article decade color case federal.","estimatedTime":"4 weeks","previewFileId":"702432e1-4294-4a74-8559-6e41f9f541e5","createdByUserId":"db1f5d92-3cf7-4b0b-b515-7b966560dd86"}'

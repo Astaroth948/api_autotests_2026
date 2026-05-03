@@ -1,0 +1,22 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос PATCH на url: http://localhost:8000/api/v1/exercises/b5fd8f0d-518a-4fd6-af39-8c8679e4e1b1
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/exercises/b5fd8f0d-518a-4fd6-af39-8c8679e4e1b1
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 200
+[32mINFO    [0m EXERCISES_ASSERTIONS:assertions.py:133 Проверить корректность ответа: Обновление задания 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение title соответствует Future ever wife discuss before turn.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение maxScore соответствует 89
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение minScore соответствует 26
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение orderIndex соответствует 70
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение description соответствует Military company impact generation him. Answer heart heart player certain possible.
+Because and see space. Discuss during radio list where account choose make.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение estimatedTime соответствует 2 weeks
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему

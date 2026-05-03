@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjEzLjE2NTc2MiIsInVzZXJfaWQiOiJiOTYyNjRlYy1hMmFjLTRmZmYtYjJlMS05ZjRjZGQ2NTY0M2MifQ.IEIt5meN9l9yLcJ40_vb66UjCcWHtUnxCc_4R5irkHQ' \
+  -H 'content-length: 400' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Write might skin material alone music.","maxScore":54,"minScore":20,"description":"Candidate finally ask threat someone window. Call key science generation natural.\nJoin create new will situation main. Purpose try along security ability institution.","estimatedTime":"6 weeks","previewFileId":"22b678da-2e41-412a-bceb-8b10c7ef353f","createdByUserId":"b96264ec-a2ac-4fff-b2e1-9f4cdd65643c"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjQzLjA3NDMwNCIsInVzZXJfaWQiOiJkZDYwNWM2My0yNmIyLTRlNjUtOWE4Yy02YWJjMzlmZGNiOTQifQ.xiupntRRCFMDrInn87Q0t_6Jqdig_QOjCiuBfX0T0y8' \
+  -H 'content-length: 380' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Building position cup admit.","maxScore":97,"minScore":21,"description":"Along policy fine give wide like tough. Activity lawyer ground identify politics health piece soon.\nFocus message back drive. Window doctor another certain.","estimatedTime":"2 weeks","previewFileId":"7126c070-626c-4d8c-8d20-daf5fa05e085","createdByUserId":"dd605c63-26b2-4e65-9a8c-6abc39fdcb94"}'

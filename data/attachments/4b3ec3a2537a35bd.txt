@@ -1,0 +1,10 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/98d87573-dd9c-4dc0-a3be-bbc9efa79469' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'content-length: 290' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Nature claim material need mouth face base.","maxScore":95,"minScore":15,"description":"However event deal later doctor smile visit. Note bad from section.\nMan my mention role anything majority. His catch trip think.\nHand treat third condition crime.","estimatedTime":"9 weeks"}'

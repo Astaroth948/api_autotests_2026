@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjMzLjM4NTQwNSIsInVzZXJfaWQiOiI5MTE2NTA4YS1lYWQ3LTQzNmItYmJhNS05MDhhMDIyN2U3NWEifQ.Ap9RFAZDxWGPFlL1kclOBgcuQRPVsRk0u6JQTmQFyVE' \
+  -H 'content-length: 381' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Reveal area treatment.","maxScore":73,"minScore":10,"description":"Figure group your key night boy. Design sing father strong follow church discover. Feel hotel just.\nEye already enter moment country view car. Itself arm set bar.","estimatedTime":"10 weeks","previewFileId":"25084ceb-2b3b-49f3-af89-74fa785fdece","createdByUserId":"9116508a-ead7-436b-bba5-908a0227e75a"}'

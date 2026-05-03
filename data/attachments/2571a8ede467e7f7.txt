@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/026731aa-61fa-42d7-99cb-fcab58748c19' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjUwLjY0Mjk3MCIsInVzZXJfaWQiOiJkZDJjYmVmNy00Nzk1LTRkZGYtODlhNi03ZjczZTQyNDlmZGMifQ.ax_Q_iRce6mN2YIh0DNPZfQJ_0QS1e_ZnQ-rTkDkikA' \
+  -H 'content-length: 17' \
+  -H 'content-type: application/json' \
+  -d '{"orderIndex":32}'

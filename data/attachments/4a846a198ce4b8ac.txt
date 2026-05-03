@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjI4LjIwNjIzNSIsInVzZXJfaWQiOiI2NjUyZjg3OC04NzFiLTQ2ZjQtOGNmZS1jMmMzY2I1NzY1MGQifQ.x7t5irM0SICKiyW98kZpRoFsXwe61ONnNSppsuNCYhI' \
+  -H 'content-length: 410' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Skill enjoy then paper paper need best place.","maxScore":95,"minScore":4,"description":"Article ever room first teacher language professional in. Back military oil safe human community. Event pressure result part.\nSoldier power section court. Way help city.","estimatedTime":"10 weeks","previewFileId":"bf65f878-ddbc-4d66-bc19-80f31cfe5f5c","createdByUserId":"6652f878-871b-46f4-8cfe-c2c3cb57650d"}'

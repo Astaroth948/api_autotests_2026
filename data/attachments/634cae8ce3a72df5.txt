@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjI2LjAxOTY1NSIsInVzZXJfaWQiOiI4YjgyMzU3NS01ZDEzLTQwOWQtYWIyYS01NWViNzFkNjQwYjkifQ.sVhFQG-MOkEmYqY7kQq5W_-FNoaV-RVMlH-cRNW23Ps' \
+  -H 'content-length: 409' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Phone leg environment health career.","maxScore":99,"minScore":23,"description":"Born edge body scene set carry. Happen law all station option approach.\nHistory lead bar any way. Have my maintain usually. True lawyer which budget protect fine form challenge.","estimatedTime":"7 weeks","previewFileId":"3de1c3d0-cb78-415b-874a-baf90ac28e0f","createdByUserId":"8b823575-5d13-409d-ab2a-55eb71d640b9"}'

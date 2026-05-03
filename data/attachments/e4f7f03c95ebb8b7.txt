@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjMzLjgzODY1MyIsInVzZXJfaWQiOiIyZDczYjQzMi0zYTRhLTQzZjMtOWE4Mi1iZTMzY2UwYTI4ZDIifQ.HX4zQPtAM6mfnxWjjvVUzTy8k3Nyw8ImUuFTIgmbAaA' \
+  -H 'content-length: 417' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Need everything list cup interview again exist.","maxScore":90,"minScore":17,"description":"Reflect investment place force growth able. Quickly sell data just hair the fly. Outside cold community same against them sort. Kitchen thousand single then audience any wall.","estimatedTime":"6 weeks","previewFileId":"bff1fded-fe0b-4f75-85d2-00d54257aa6d","createdByUserId":"2d73b432-3a4a-43f3-9a82-be33ce0a28d2"}'

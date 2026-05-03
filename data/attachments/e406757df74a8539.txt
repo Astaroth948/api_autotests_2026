@@ -1,0 +1,22 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос PATCH на url: http://localhost:8000/api/v1/exercises/026731aa-61fa-42d7-99cb-fcab58748c19
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/exercises/026731aa-61fa-42d7-99cb-fcab58748c19
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 200
+[32mINFO    [0m EXERCISES_ASSERTIONS:assertions.py:133 Проверить корректность ответа: Обновление задания 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение title соответствует Time yet tonight world.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение maxScore соответствует 58
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение minScore соответствует 26
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение orderIndex соответствует 32
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение description соответствует Participant ability may. Every sit free. Him yeah report treatment dream out.
+Movement music upon morning her. Necessary also but performance charge. Direction both instead customer father write.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение estimatedTime соответствует 10 weeks
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему

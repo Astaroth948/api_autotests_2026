@@ -1,0 +1,22 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/exercises
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос PATCH на url: http://localhost:8000/api/v1/exercises/734af9d8-4d6d-4c3c-b467-4356337294c8
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/exercises/734af9d8-4d6d-4c3c-b467-4356337294c8
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 200
+[32mINFO    [0m EXERCISES_ASSERTIONS:assertions.py:133 Проверить корректность ответа: Обновление задания 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение title соответствует Huge us send break network none.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение maxScore соответствует 54
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение minScore соответствует 9
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение orderIndex соответствует 49
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение description соответствует Billion sense seem main many. Onto late author step apply. Most law theory man serve always.
+Car unit explain least prevent range together.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение estimatedTime соответствует 1 weeks
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему

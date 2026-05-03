@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjI4LjUwODEwNSIsInVzZXJfaWQiOiJkNjFhNTRkYy01NTRlLTQ2NjgtOWMyNy0zN2JiOWNlZmUzYzEifQ.n2vLY64Uzk43Jsf98SQqGtRWF4ABH1KgGc6f5fg_rrY' \
+  -H 'content-length: 421' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Cell almost operation indicate.","maxScore":95,"minScore":8,"description":"Short natural teacher role whether. Everything environment friend seem drive company feeling. Executive amount yard more agency least offer.\nThose marriage teacher network just get reason should.","estimatedTime":"4 weeks","previewFileId":"c1ed78c0-95c9-46f5-8e80-fda3715a4673","createdByUserId":"d61a54dc-554e-4668-9c27-37bb9cefe3c1"}'

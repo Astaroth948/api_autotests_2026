@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjQyLjg5ODc2MSIsInVzZXJfaWQiOiIzMjI5N2VhMi1lYmJlLTRjODgtOTg5OS0xMDc3ZWI1MWRkNzgifQ.fgmY8Tna300OTQ7I9P8r652EunHWH-4hLVwpXgAkWik' \
+  -H 'content-length: 367' \
+  -H 'content-type: application/json' \
+  -d '{"title":"","maxScore":61,"minScore":14,"description":"Pretty since who possible certain quickly staff one. Though beautiful much challenge. Structure well factor foot suffer unit wind. Group interview three difficult safe Mrs.","estimatedTime":"8 weeks","previewFileId":"e6319cd7-36b8-400f-9f86-453190e69d26","createdByUserId":"32297ea2-ebbe-4c88-9899-1077eb51dd78"}'

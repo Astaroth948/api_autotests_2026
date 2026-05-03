@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjE4LjgzNTY4MiIsInVzZXJfaWQiOiI4M2IxMmU0Yy1lOWY3LTRlZjAtYTViOS02MjVjZGU2MTljNDQifQ.q1PLLctmmIj4GtZ_cUTLzshuDDleiZtc_h66zHfeY_4' \
+  -H 'content-length: 382' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Long concern everyone letter book.","maxScore":57,"minScore":15,"description":"Ground the late but ready. Per culture few book personal garden. Relationship three window professional Mr. Account others sure say brother result prove.","estimatedTime":"4 weeks","previewFileId":"e5a8d469-d647-4009-85ae-cc20901f37f7","createdByUserId":"83b12e4c-e9f7-4ef0-a5b9-625cde619c44"}'

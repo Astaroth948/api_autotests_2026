@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjU2LjMyODgyMyIsInVzZXJfaWQiOiI1YmFmMTE2Yi1jNjYyLTQ1MzktODMxNy0zNDA5Y2YwM2IwYTgifQ.NwCPamr40R8orkRPsBYB1jIWDKyk-BlC2so_I32SV7c' \
+  -H 'content-length: 277' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Around safe admit sometimes.","description":"Door art be suffer wall. People every leg attention impact study suggest. Cost himself executive film my so.","previewFileId":"b9516d37-97b7-4301-b565-2d2b7b33438e","createdByUserId":"5baf116b-c662-4539-8317-3409cf03b0a8"}'

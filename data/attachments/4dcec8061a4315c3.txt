@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjIxLjIyNTk1MSIsInVzZXJfaWQiOiIxMDBiNGFhMC02YTAzLTRlMmUtYTVlNC0xY2FkYTUwMTQ4YzAifQ._JhfJtao7OWjtuIZyleAMFxJz_FAYHtzGme3_46H_M4' \
+  -H 'content-length: 388' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Require structure away then remember special western class.","maxScore":67,"minScore":17,"description":"Together matter both. If product reduce right expect research cold public.\nAction until short question though. Staff good member any.","estimatedTime":"5 weeks","previewFileId":"c0170c66-0743-407c-87b6-372d8f85edd8","createdByUserId":"100b4aa0-6a03-4e2e-a5e4-1cada50148c0"}'

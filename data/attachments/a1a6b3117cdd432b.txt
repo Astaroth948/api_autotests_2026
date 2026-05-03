@@ -1,0 +1,10 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/5b391785-199f-4fca-b438-5aec7b3e35c8' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'content-length: 205' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Range get chair lay speak free.","maxScore":55,"minScore":27,"orderIndex":21,"description":"Paper police someone ask beyond. Could identify citizen machine gun movie.","estimatedTime":"10 weeks"}'

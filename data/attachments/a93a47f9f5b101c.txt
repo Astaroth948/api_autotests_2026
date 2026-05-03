@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/66d9f204-5f2e-4ec0-8237-8326d3e77af8' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjI3LjIwOTcwOCIsInVzZXJfaWQiOiIzOTZlY2VkZi03NDg0LTQ3NDctOGZkNS0yODgxMGQ1Y2Q5NTIifQ.0JrIls_avKwfChzxZ88APcFLVymt052GAZh9jv2v5ls' \
+  -H 'content-length: 254' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Hot pull her fall figure material over down.","maxScore":96,"minScore":19,"description":"Fund person reach term.\nHigh Democrat six score off follow. Real read market its early develop more. Open example charge trade build.","estimatedTime":""}'

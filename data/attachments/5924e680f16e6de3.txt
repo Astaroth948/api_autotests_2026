@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjE0LjY2OTY0NSIsInVzZXJfaWQiOiIxZmE3ZTY0MS1hNTJiLTRkN2UtYTc3ZC1hZWQwY2Y0MmExNjMifQ.GFcEhLI43nly4erZLheHiOSUe_gZvoYI0zykeuZIG18' \
+  -H 'content-length: 352' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Network model cup on.","maxScore":55,"minScore":9,"description":"Recognize dark high morning nothing let.\nBar impact body strategy. My final tend even nature partner total. Over write decision similar.","estimatedTime":"5 weeks","previewFileId":"88ec5982-7866-411b-80ad-1a9fae75fc2c","createdByUserId":"1fa7e641-a52b-4d7e-a77d-aed0cf42a163"}'

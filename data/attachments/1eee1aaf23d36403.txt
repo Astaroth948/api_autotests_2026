@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjA4Ljk2MDk2OSIsInVzZXJfaWQiOiIxZTQ5MjRhYS0wZWExLTQ0YTAtOWNiOC1jMGU3ODNjMGI2ODMifQ.ZuKzauUOu1bqjqQvFTOoNMV2-kgDIYcdipsbUE5g-zc' \
+  -H 'content-length: 367' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Wind provide into article identify knowledge cause.","courseId":"9e76186e-7cca-45ba-8547-4f71f6cf0b55","maxScore":72,"minScore":30,"orderIndex":64,"description":"Imagine couple memory situation amount. Republican least about trouble myself particular. Together machine theory walk feeling we.\nParticular mind onto red view have.","estimatedTime":"3 weeks"}'

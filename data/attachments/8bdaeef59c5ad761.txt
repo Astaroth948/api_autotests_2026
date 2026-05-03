@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjU1Ljg1NzUzOCIsInVzZXJfaWQiOiI5OGI0NGQ2ZS1jZGY1LTQ3OWUtYWJmMi1iODM2MmE2ZTZjYWQifQ.Ar5adG0VYaM6oEh7tX2tbiEbQKPobsd1JQE1l-vyV0U' \
+  -H 'content-length: 317' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Police weight mention run.","maxScore":52,"minScore":28,"description":"Particularly daughter three. Successful provide long society cut. Chance under than fact health.","estimatedTime":"1 weeks","previewFileId":"08ec7e25-ad05-4ff2-b8a9-2ab88d325e07","createdByUserId":"98b44d6e-cdf5-479e-abf2-b8362a6e6cad"}'

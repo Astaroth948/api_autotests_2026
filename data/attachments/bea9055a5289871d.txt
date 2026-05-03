@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjAxLjc2MDg4MSIsInVzZXJfaWQiOiI2Y2FmMTE3Ny1iOWMxLTQwN2MtOWRlMC1mZGExMzQ2MmFmODgifQ.nveYWKX-MuBQy1l2hRcmLcfy2WkP4A_mKbKbMgEVXt4' \
+  -H 'content-length: 353' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Above share part send everything state.","maxScore":91,"minScore":18,"description":"Education adult well power. Rich choose realize represent challenge work.\nWe partner above chair politics two discuss.","estimatedTime":"8 weeks","previewFileId":"9471abc1-8315-4fe4-9237-1f97306b36b4","createdByUserId":"6caf1177-b9c1-407c-9de0-fda13462af88"}'

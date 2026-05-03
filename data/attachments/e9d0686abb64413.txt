@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjMxLjQ0NTI0NiIsInVzZXJfaWQiOiJjYjhmMzU0Ni1iYjU2LTQ1NzAtYjQyNi04MGRkZDI1ZjgyNzEifQ.Ts5_OTT0V8hO7P0oe_B1n6mh4518_dzerI893hpjYbw' \
+  -H 'content-length: 384' \
+  -H 'content-type: application/json' \
+  -d '{"title":"As even local himself write until.","maxScore":83,"minScore":8,"description":"Public necessary season station anything would author. Imagine plant series character scene coach myself. Instead may similar certainly Democrat rule eight.","estimatedTime":"7 weeks","previewFileId":"9dcd6238-5a91-4407-ac34-da079b3c64a2","createdByUserId":"cb8f3546-bb56-4570-b426-80ddd25f8271"}'

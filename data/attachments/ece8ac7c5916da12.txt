@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjM2LjY5MzQxNyIsInVzZXJfaWQiOiJlYjM1OWY3OS02YTJlLTQ5ZTItOWNlMi0xNTk1OTgzZjJmNzAifQ.Q8dWSj72R2x0oqB7HDaaEZl-2ZzVFMIQFkXW4BHduig' \
+  -H 'content-length: 421' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Measure central economic threat believe.","maxScore":82,"minScore":20,"description":"Floor country clear rate five successful. Sort task tell just. Discussion professor listen beautiful least decision sell.\nCompany ok wear rock. Its direction experience only conference.","estimatedTime":"5 weeks","previewFileId":"e8c6c56a-6437-4e10-934f-9a3b634374c0","createdByUserId":"eb359f79-6a2e-49e2-9ce2-1595983f2f70"}'

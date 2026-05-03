@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjAwLjIwMDcxOSIsInVzZXJfaWQiOiI4NmI0MzcwZi1iOWU5LTQ0MDctYmY2Zi00MjhhMzJmOTg4NzQifQ.xJMesXbrox9ZgE6N8wSVEsMdZyFhodRs54OSVL5DwNU' \
+  -H 'content-length: 420' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Open week they sure form.","maxScore":54,"minScore":12,"description":"Send staff chair through bar today. Almost easy while fund where traditional theory. Need discover common century. This water begin center have traditional.\nLike newspaper mean with scene late break.","estimatedTime":"2 weeks","previewFileId":"c699af9f-7c77-438f-834c-e9041181fc71","createdByUserId":"86b4370f-b9e9-4407-bf6f-428a32f98874"}'

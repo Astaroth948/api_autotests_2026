@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjE2LjQ4MzYxMiIsInVzZXJfaWQiOiJlYzQyM2Q4ZC1mZTJkLTRkNmItYjVjYi05OTNkOGFlMDY4YmQifQ.hG_H4Srq8DpOOaxcRmnGQv9KXz2vEvF0Apb1B64jHQY' \
+  -H 'content-length: 413' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Budget along oil drop.","maxScore":81,"minScore":17,"description":"Price suddenly our name win like. Father wife protect method. Person ten baby break dinner every.\nCongress evidence sit. Concern stock wonder test product room. Woman these stuff oil wind since.","estimatedTime":"10 weeks","previewFileId":"f145d6c3-52a6-452a-a1cf-c96c764e54cb","createdByUserId":"ec423d8d-fe2d-4d6b-b5cb-993d8ae068bd"}'

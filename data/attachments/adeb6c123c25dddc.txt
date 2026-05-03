@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjUzLjk3NDc4MyIsInVzZXJfaWQiOiI4NDkwY2JhNS1mYTNhLTQzNjctOTJjNS0wMzkyYWE2MWJiNjUifQ.IAiIrxSENXGXuo98XQQ77k7hZ9XRqNHDYYBlaAP4znY' \
+  -H 'content-length: 402' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Public catch someone prevent no writer.","maxScore":54,"minScore":22,"description":"Marriage man himself training eight green ten. Upon sing low.\nFamily enough television their major bit specific. Share myself weight from bed. Art owner fill computer.","estimatedTime":"8 weeks","previewFileId":"b7b67576-dfae-4c1d-9da8-0a4696f76bf4","createdByUserId":"8490cba5-fa3a-4367-92c5-0392aa61bb65"}'

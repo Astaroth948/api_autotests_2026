@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjU5Ljk1NDQyNCIsInVzZXJfaWQiOiJiNzhiOGNjMi1hYTllLTQyYjMtYTliMy01NDc0NWJlZGMzMjMifQ.FUSNLQN2imMy27EtiFzPIz8kP05mw7JWc-LPKegP6jw' \
+  -H 'content-length: 450' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Chair necessary sister toward movement turn resource feeling.","maxScore":85,"minScore":4,"description":"Soldier property Mrs reduce simply second detail. Type high free reveal impact.\nThree north than price better peace behind. Guess realize property consumer write.\nBig save girl nearly behavior.","estimatedTime":"8 weeks","previewFileId":"9bf091d7-fa2f-4a44-a9f4-ba69bb0aaec0","createdByUserId":"b78b8cc2-aa9e-42b3-a9b3-54745bedc323"}'

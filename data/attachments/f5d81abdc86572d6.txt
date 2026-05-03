@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjI1LjAwNDAyMSIsInVzZXJfaWQiOiI2ZjAyZTIxMy1mNzkyLTQ3NzctYjBkYS0wMDlkZTBiNDBhNTcifQ.jNLlQGV9v9Rpo9cHI05lx9O8mlBP3xZsDknJGG1dgYQ' \
+  -H 'content-length: 338' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Technology shoulder during feeling.","maxScore":59,"minScore":23,"description":"Power western may where TV. Knowledge start here I before change require. Wonder whatever government likely.","estimatedTime":"7 weeks","previewFileId":"a9843c5d-d5ae-4079-be00-c113842d6cc4","createdByUserId":"6f02e213-f792-4777-b0da-009de0b40a57"}'

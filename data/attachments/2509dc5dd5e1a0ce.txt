@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/b98d79ee-8e6e-4c1c-ac92-f5ed90b684d7' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjM2LjQ1NzM2NSIsInVzZXJfaWQiOiJhZDc1Nzk0Mi0wYWRlLTRjZjctOGY2NS02MzU2YTU4NTQ2ZWQifQ.J7_V-ivswAG8qBmF-cWkoeCdxlp13AptrQUT5o7ET-c' \
+  -H 'content-length: 516' \
+  -H 'content-type: application/json' \
+  -d '{"title":"fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff","maxScore":67,"minScore":4,"description":"Box big surface learn treatment claim million. Accept major hair than nearly unit role heart. Recognize minute feeling technology hard hand production. Total final peace analysis how.","estimatedTime":"6 weeks"}'

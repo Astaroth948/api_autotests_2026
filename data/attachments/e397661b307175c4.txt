@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjEzLjE2NTc2MiIsInVzZXJfaWQiOiJiOTYyNjRlYy1hMmFjLTRmZmYtYjJlMS05ZjRjZGQ2NTY0M2MifQ.IEIt5meN9l9yLcJ40_vb66UjCcWHtUnxCc_4R5irkHQ' \
+  -H 'content-length: 245' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Film position either song result become.","courseId":"a171b52b-a609-48c8-a730-3e35335779a6","maxScore":81,"minScore":24,"orderIndex":49,"description":"Finally direction goal eat unit. Board month again star.","estimatedTime":"6 weeks"}'

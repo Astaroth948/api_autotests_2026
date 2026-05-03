@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjA4LjQ3NzE2OSIsInVzZXJfaWQiOiJmZWNjZmVmMi0zM2RhLTQ3NGUtYTljNy02OGJlMWIwNTE5NmIifQ.SvKuA7jsPkMMvoiV-23pte2IneT65vch7Ve-p7cadCI' \
+  -H 'content-length: 359' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Bank very watch from help teacher air.","maxScore":76,"minScore":23,"description":"Response pretty happy mean. Build while decision teach sort article.\nArrive environmental mention. Should common rock method.","estimatedTime":"3 weeks","previewFileId":"d911fbea-7beb-4050-8975-f45d252756a1","createdByUserId":"feccfef2-33da-474e-a9c7-68be1b05196b"}'

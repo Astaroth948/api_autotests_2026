@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjQ3LjAyMjI0NyIsInVzZXJfaWQiOiI3NTgyMDE5Yy04OThiLTQ3NDUtODcyMC05MWU5NTMyYjk5MjIifQ.6Gw18PibPVdBqWgWXLEvPSEDHE5hiFN9LO8JGJv8Wws' \
+  -H 'content-length: 602' \
+  -H 'content-type: application/json' \
+  -d '{"title":"fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff","maxScore":89,"minScore":1,"description":"Professor others later. Walk close also network. Fine south design something.\nCard check operation ball. Church history write feeling military law analysis.","estimatedTime":"2 weeks","previewFileId":"23966d5e-98c1-470b-9388-fe097b2427e8","createdByUserId":"7582019c-898b-4745-8720-91e9532b9922"}'

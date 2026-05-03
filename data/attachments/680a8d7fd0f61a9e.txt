@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjAwLjY1NDE3MiIsInVzZXJfaWQiOiI0YmFhMjM2Mi1mZWRiLTQ1NTctYTIwZC1kN2Q2MTk3MGIzNTcifQ.pdkqLyHWXdrInZWWpBsmiUioQc2bstq0EbRTMZz6rzc' \
+  -H 'content-length: 232' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Bag safe minute public team economy.","maxScore":66,"minScore":29,"description":"Lead itself laugh deal consumer person. Notice mean fact main sell body vote. Baby ten upon card service perhaps.","estimatedTime":"6 weeks"}'

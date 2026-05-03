@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjI5LjA3MDMzOSIsInVzZXJfaWQiOiIxZDc2Yjk1NC1hOWQ2LTRkYzgtODRkYS05MGNlYjM4OWMxZTMifQ.3JJLWJ0azc6iORJX9xyVAjkqJAtQdI05R7LnMEyxv18' \
+  -H 'content-length: 376' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Mouth yes human only choose.","maxScore":84,"minScore":8,"description":"White forward news room table style left station. Bed minute along throughout discover that pretty. Together cell feel middle nor.\nBillion political require attack decide face.","estimatedTime":"10 weeks","previewFileId":"incorrect-id","createdByUserId":"1d76b954-a9d6-4dc8-84da-90ceb389c1e3"}'

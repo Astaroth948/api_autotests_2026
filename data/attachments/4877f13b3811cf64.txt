@@ -1,0 +1,13 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 422 Unprocessable Content от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 422
+[32mINFO    [0m STR_ERRORS_ASSERTIONS:string.py:55 Проверить ответ ошибки: Слишком длинное значение lastName
+[32mINFO    [0m VALIDATION_ERRORS_ASSERTIONS:validation.py:44 Проверить ответ ошибки: Ошибка валидации
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:96 Проверить, что значение длины "detail"соответствует 1
+[32mINFO    [0m VALIDATION_ERRORS_ASSERTIONS:validation.py:27 Проверить Ошибку валидации
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение type соответствует string_too_long
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение input соответствует fffffffffffffffffffffffffffffffffffffffffffffffffff
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение ctx соответствует {'max_length': 50}
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение msg соответствует String should have at most 50 characters
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение loc соответствует ['body', 'lastName']
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему

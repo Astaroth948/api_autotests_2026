@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/97f51346-2e49-46e8-8c1d-5f10ff74d5e2' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjM2LjY5MzQxNyIsInVzZXJfaWQiOiJlYjM1OWY3OS02YTJlLTQ5ZTItOWNlMi0xNTk1OTgzZjJmNzAifQ.Q8dWSj72R2x0oqB7HDaaEZl-2ZzVFMIQFkXW4BHduig' \
+  -H 'content-length: 212' \
+  -H 'content-type: application/json' \
+  -d '{"title":"","maxScore":62,"minScore":3,"description":"Four crime organization sea agree baby he. Free politics this card. Research might meeting. Leave lawyer though picture leg coach.","estimatedTime":"1 weeks"}'

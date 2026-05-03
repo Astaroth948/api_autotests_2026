@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjM4LjIwMzIwMSIsInVzZXJfaWQiOiJmZTJiMDQ1ZC02ZjIzLTRiODEtYWIxNy00ODhlZmI3OGFlMGQifQ.pVXCF77VEP9encjlLYfAuHuxWkKfggLGoFex728u8H4' \
+  -H 'content-length: 414' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Some politics five than.","maxScore":89,"minScore":8,"description":"Should condition hair look work simply. Where country turn everyone rock up. Democrat case daughter generation.\nThan today medical successful today guess night. Me song happy live represent main.","estimatedTime":"6 weeks","previewFileId":"820ce628-421f-4594-8d91-c9989aa6a94a","createdByUserId":"fe2b045d-6f23-4b81-ab17-488efb78ae0d"}'

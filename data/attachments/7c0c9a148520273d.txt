@@ -1,0 +1,10 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'content-length: 445' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Sometimes nearly evidence give return military rock.","maxScore":97,"minScore":13,"description":"White politics point list seven. Raise pressure build. Raise learn create south.\nFact like argue continue throw time health should. Major better good economy why ten. Policy hair worker than truth.","estimatedTime":"5 weeks","previewFileId":"a7dd4a33-85aa-45d0-9b55-4ca406911984","createdByUserId":"f2928437-c182-4deb-91d2-c043575bd809"}'

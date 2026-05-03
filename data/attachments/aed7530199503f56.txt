@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/0d24c79b-dff9-40ba-b9ca-c10d3a268fa5' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjI3LjA3MjI1NyIsInVzZXJfaWQiOiI5ZjFmZDk2NS1hOTMyLTQwZjItYTk0Yy05OTEzM2IwNmNiZjAifQ.Nr25rfpIRbKslcZDPs76lCYfGE6WiIO7BNPqTv3BYa0' \
+  -H 'content-length: 143' \
+  -H 'content-type: application/json' \
+  -d '{"description":"Garden whose serve necessary. Everything political leader arrive level student could soldier. Successful plan force say work."}'

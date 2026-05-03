@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjM4LjczNzA3MCIsInVzZXJfaWQiOiI0NzFiMTI5NC05ZmRiLTRlNzQtOTdkOS0wNmU4ZTkzYWFhZWEifQ.PIGk_x31zVX9NGWTxoPUUKLBlPO5OGhNHlyeyt3ap2E' \
+  -H 'content-length: 271' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Own road president consider serious.","maxScore":67,"minScore":15,"description":"Pretty sister provide television daughter hear.","estimatedTime":"","previewFileId":"44c9a950-34d3-4283-bdf7-8f66dec00d29","createdByUserId":"471b1294-9fdb-4e74-97d9-06e8e93aaaea"}'

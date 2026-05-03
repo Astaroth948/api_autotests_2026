@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDEwOjU5OjU5LjcxODU2OSIsInVzZXJfaWQiOiJjZDkyMjFiNy0wNGRkLTQ4ZmYtYmEwMS03M2YzMTMwZTMxNTcifQ.-ZnmgoGQdB2beGx0WakHAZ2Ok1tRaRNBxfCAX3tts2g' \
+  -H 'content-length: 336' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Tree space rise development mean hospital serve.","maxScore":71,"minScore":5,"description":"Time cup image Mrs others serve. Ahead become bed thing recently. Nearly white situation poor.","estimatedTime":"2 weeks","previewFileId":"846fa371-03d9-4080-adbc-f9131a214cde","createdByUserId":"cd9221b7-04dd-48ff-ba01-73f3130e3157"}'

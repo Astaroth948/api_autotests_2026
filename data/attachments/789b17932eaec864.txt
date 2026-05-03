@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjE2LjQ4MzYxMiIsInVzZXJfaWQiOiJlYzQyM2Q4ZC1mZTJkLTRkNmItYjVjYi05OTNkOGFlMDY4YmQifQ.hG_H4Srq8DpOOaxcRmnGQv9KXz2vEvF0Apb1B64jHQY' \
+  -H 'content-length: 286' \
+  -H 'content-type: application/json' \
+  -d '{"title":"","courseId":"3207cb1e-c43e-4d24-a519-e15875655f03","maxScore":82,"minScore":14,"orderIndex":3,"description":"Nearly wide yeah population bad guy. Between cause surface power. Lawyer pull however leg probably. Why music five foot experience change.","estimatedTime":"6 weeks"}'

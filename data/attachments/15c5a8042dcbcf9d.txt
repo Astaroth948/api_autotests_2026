@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjExLjY2NTM5NiIsInVzZXJfaWQiOiI3YWViMjEwZC01MDcyLTQyM2QtYmI2MS01ZDRhZDNiZWI5NWEifQ.KlHhHLqReWq77ygPJovcHaWBnNmqSKxafNndVg77MU4' \
+  -H 'content-length: 389' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Speech everything find his ago.","maxScore":80,"minScore":6,"description":"Me her understand operation evening responsibility only most. Could enter college gas event gas.\nCommon fill TV indeed movie size. Paper commercial property campaign fall. Wrong evidence treat floor.","estimatedTime":"9 weeks","previewFileId":"","createdByUserId":"7aeb210d-5072-423d-bb61-5d4ad3beb95a"}'

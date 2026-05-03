@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjEwLjQzODQ3NCIsInVzZXJfaWQiOiI5ZWUyMmIyNi00N2EzLTQ3NjMtYjhmMi03ODhjNmMyYTA4ZDcifQ.TMivSgIzMm3Ys1OJJ9TtU9TEOZ9UKeNXyHCVw1i76ws' \
+  -H 'content-length: 378' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Crime notice himself seven someone.","maxScore":64,"minScore":9,"description":"Baby soldier air rule court. Bank several money risk manage try.\nFocus happen result front state leave. Trade event thing treatment fall cover fall.","estimatedTime":"8 weeks","previewFileId":"4773d78d-e09b-47d2-8a40-86fa77ea694f","createdByUserId":"9ee22b26-47a3-4763-b8f2-788c6c2a08d7"}'

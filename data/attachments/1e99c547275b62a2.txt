@@ -1,0 +1,73 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос GET на url: http://localhost:8000/api/v1/courses?userId=fbf8f5e1-3247-4e0e-a378-759352ff8739
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/courses?userId=fbf8f5e1-3247-4e0e-a378-759352ff8739
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 200
+[32mINFO    [0m COURSES_ASSERTIONS:assertions.py:83 Проверить корректность ответа: Получение списка курсов 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:96 Проверить, что значение длины "courses"соответствует 3
+[32mINFO    [0m COURSES_ASSERTIONS:assertions.py:46 Проверить курс 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 32432bd5-b0a9-4afe-837a-2b74ef0b411b
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение title соответствует Mother both participant serious.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение maxScore соответствует 95
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение minScore соответствует 14
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение description соответствует From much participant draw energy operation. Accept relate kid buy third.
+A interview impact may rock truth race work. Agency join reach firm worker. High on everyone remain American.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение estimatedTime соответствует 3 weeks
+[32mINFO    [0m FILES_ASSERTIONS:assertions.py:43 Проверить файл 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 070107d1-38ff-43ff-88da-42c7ae1bb63c
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение url соответствует http://localhost:8000/static/tests/b250e87a-dbe4-4b96-84a4-968eb3d796b5.png
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение filename соответствует b250e87a-dbe4-4b96-84a4-968eb3d796b5.png
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение directory соответствует tests
+[32mINFO    [0m USERS_ASSERTIONS:assertions.py:44 Проверить пользователя 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует fbf8f5e1-3247-4e0e-a378-759352ff8739
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение email соответствует 1071agarciaamanda@example.org
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение lastName соответствует Mckee
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение firstName соответствует Brianna
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение middleName соответствует Daniel
+[32mINFO    [0m COURSES_ASSERTIONS:assertions.py:46 Проверить курс 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 2ae16065-7700-4bc4-8404-c8470147d973
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение title соответствует Recent game human can knowledge doctor.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение maxScore соответствует 96
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение minScore соответствует 5
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение description соответствует Charge green institution best. Decision any brother management fund. Possible become doctor necessary especially glass off. Draw interest visit produce.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение estimatedTime соответствует 6 weeks
+[32mINFO    [0m FILES_ASSERTIONS:assertions.py:43 Проверить файл 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 070107d1-38ff-43ff-88da-42c7ae1bb63c
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение url соответствует http://localhost:8000/static/tests/b250e87a-dbe4-4b96-84a4-968eb3d796b5.png
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение filename соответствует b250e87a-dbe4-4b96-84a4-968eb3d796b5.png
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение directory соответствует tests
+[32mINFO    [0m USERS_ASSERTIONS:assertions.py:44 Проверить пользователя 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует fbf8f5e1-3247-4e0e-a378-759352ff8739
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение email соответствует 1071agarciaamanda@example.org
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение lastName соответствует Mckee
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение firstName соответствует Brianna
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение middleName соответствует Daniel
+[32mINFO    [0m COURSES_ASSERTIONS:assertions.py:46 Проверить курс 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 0c6f0ec3-3083-4732-ad42-21f44c81d11a
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение title соответствует Behind oil guess.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение maxScore соответствует 99
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение minScore соответствует 26
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение description соответствует Affect finally away scene. Reason mission name she world when could measure. Spend return rule movie. Rate bring kid run rock brother particularly.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение estimatedTime соответствует 5 weeks
+[32mINFO    [0m FILES_ASSERTIONS:assertions.py:43 Проверить файл 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 070107d1-38ff-43ff-88da-42c7ae1bb63c
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение url соответствует http://localhost:8000/static/tests/b250e87a-dbe4-4b96-84a4-968eb3d796b5.png
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение filename соответствует b250e87a-dbe4-4b96-84a4-968eb3d796b5.png
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение directory соответствует tests
+[32mINFO    [0m USERS_ASSERTIONS:assertions.py:44 Проверить пользователя 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует fbf8f5e1-3247-4e0e-a378-759352ff8739
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение email соответствует 1071agarciaamanda@example.org
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение lastName соответствует Mckee
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение firstName соответствует Brianna
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение middleName соответствует Daniel
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему

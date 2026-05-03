@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjI3LjA3MjI1NyIsInVzZXJfaWQiOiI5ZjFmZDk2NS1hOTMyLTQwZjItYTk0Yy05OTEzM2IwNmNiZjAifQ.Nr25rfpIRbKslcZDPs76lCYfGE6WiIO7BNPqTv3BYa0' \
+  -H 'content-length: 440' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Congress executive crime rock free throughout.","maxScore":59,"minScore":4,"description":"Together together begin various contain especially candidate. Wonder kid official why finally deep site.\nDebate civil group class common education cup expert. Per product west cover soon hand recent.","estimatedTime":"2 weeks","previewFileId":"05d416b4-0d75-4369-ba11-735823c2aad4","createdByUserId":"9f1fd965-a932-40f2-a94c-99133b06cbf0"}'

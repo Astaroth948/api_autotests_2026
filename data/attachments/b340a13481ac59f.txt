@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjA4LjQ3NzE2OSIsInVzZXJfaWQiOiJmZWNjZmVmMi0zM2RhLTQ3NGUtYTljNy02OGJlMWIwNTE5NmIifQ.SvKuA7jsPkMMvoiV-23pte2IneT65vch7Ve-p7cadCI' \
+  -H 'content-length: 346' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Future ever wife discuss before turn.","courseId":"27fe990d-92ec-4d35-b465-dc95ca7ee536","maxScore":89,"minScore":26,"orderIndex":70,"description":"Military company impact generation him. Answer heart heart player certain possible.\nBecause and see space. Discuss during radio list where account choose make.","estimatedTime":"6 weeks"}'

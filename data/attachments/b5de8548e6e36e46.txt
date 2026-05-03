@@ -1,0 +1,17 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 200
+[32mINFO    [0m USERS_ASSERTIONS:assertions.py:74 Проверить корректность ответа: Создание пользователя 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение email соответствует 53271carlsonpatty@mail.ru
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение lastName соответствует Sharp
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение firstName соответствует Javier
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение middleName соответствует Mark
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему
+[32mINFO    [0m USERS_ASSERTIONS:assertions.py:131 Проверить наличие пользователя 
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос GET на url: http://localhost:8000/api/v1/users/21cf4648-963b-4c05-93c7-bb282f8a53e1
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users/21cf4648-963b-4c05-93c7-bb282f8a53e1
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 200

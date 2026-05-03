@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjM2LjQ1NzM2NSIsInVzZXJfaWQiOiJhZDc1Nzk0Mi0wYWRlLTRjZjctOGY2NS02MzU2YTU4NTQ2ZWQifQ.J7_V-ivswAG8qBmF-cWkoeCdxlp13AptrQUT5o7ET-c' \
+  -H 'content-length: 303' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Side professor yard two authority machine.","maxScore":98,"minScore":20,"description":"Head whole real read along edge art leader. Third board cell city.","estimatedTime":"1 weeks","previewFileId":"70f18474-656c-495c-9d4a-d9910e126803","createdByUserId":"ad757942-0ade-4cf7-8f65-6356a58546ed"}'

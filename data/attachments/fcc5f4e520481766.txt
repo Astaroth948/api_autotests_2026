@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjI0Ljk1MzExOSIsInVzZXJfaWQiOiJiMGU0YWQ0YS1mMTQ5LTQ5ZjQtODkyZC05YzNlN2IzNmNiMzIifQ.npU_3D6AIv4ApJY0vV1cIeOmWiP2MR9CeVFAmiVzLgY' \
+  -H 'content-length: 416' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Store set hair plan for fish.","maxScore":72,"minScore":5,"description":"Up continue force bring discover others. Its inside charge last eye relate.\nDifferent ability job control cultural choose. Number century change rest thought assume pretty. Interest kind face.","estimatedTime":"8 weeks","previewFileId":"78f3f5de-d49e-4a1f-8934-d1b91e25fb13","createdByUserId":"b0e4ad4a-f149-49f4-892d-9c3e7b36cb32"}'

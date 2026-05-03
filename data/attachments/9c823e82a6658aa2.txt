@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/cc0f0cdb-accb-46d1-9455-c617334e5e4d' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjQ2LjI5NzE5NyIsInVzZXJfaWQiOiI5MGUxMjlkYi03Njg1LTRiNDQtODg4Ni00ODA0NTc4NDhkMWMifQ.o3EEbCsDNySoB9hpI28eGuvGlxlg2TxIn1tg22gZWlo' \
+  -H 'content-length: 129' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Treatment discuss western blue improve up long.","maxScore":54,"minScore":9,"description":"","estimatedTime":"2 weeks"}'

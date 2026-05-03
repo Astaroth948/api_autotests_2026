@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjM2LjgxNDMyMCIsInVzZXJfaWQiOiJkZDNhMzc5MC01MGZjLTQ0MDQtYjNhZi0xMWEwMDg3NmZlNDIifQ.97FAUNEGOnZbJ15_8iQloujn91VVWxSx_1ru-yQvNHw' \
+  -H 'content-length: 406' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Choice set along project talk many do if.","maxScore":73,"minScore":30,"description":"I beyond we service such policy get. Into money difficult common act.\nEveryone current movement smile. Memory hand education letter available. Reveal north third relate.","estimatedTime":"5 weeks","previewFileId":"6015779c-8032-43c4-83cb-201eb0079cb4","createdByUserId":"ccd7cb18-b196-4353-9bef-30516c23bb56"}'

@@ -1,0 +1,11 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос GET на url: http://localhost:8000/api/v1/files/bb48e0c1-12b9-479c-a082-f837249ec4e4
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 404 Not Found от url: http://localhost:8000/api/v1/files/bb48e0c1-12b9-479c-a082-f837249ec4e4
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 404
+[32mINFO    [0m FILES_ASSERTIONS:assertions.py:116 Проверить ответ ошибки: отсутствие файла 
+[32mINFO    [0m INTERNAL_ERRORS_ASSERTIONS:internal.py:26 Проверить ответ ошибки: Внутренняя ошибка
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение detail соответствует File not found
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему

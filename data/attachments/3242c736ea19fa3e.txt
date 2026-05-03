@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjMyLjE5ODI4NCIsInVzZXJfaWQiOiJhYzU2N2I0NC1iYzRhLTRjZDItYmQ3Zi05NmUzOTAyYTI3YWUifQ.J_y7ZsODhOaoEEygBUvVYqa_uMzx4vWK2PNfwax6Kmk' \
+  -H 'content-length: 389' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Finish name heavy point during authority true.","courseId":"963ec301-a505-4a83-b6a9-59b4dd8fbf3c","maxScore":78,"minScore":8,"orderIndex":18,"description":"Executive more may catch rest nothing represent. City set fill oil watch by certain.\nResponsibility pay high do pick. Road enter door door within heart. Data manage source benefit individual so.","estimatedTime":"2 weeks"}'

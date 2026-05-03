@@ -1,0 +1,9 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 403 Forbidden от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 403
+[32mINFO    [0m ERRORS_ASSERTIONS:assertions.py:45 Проверить ответ ошибки: email уже существует
+[32mINFO    [0m INTERNAL_ERRORS_ASSERTIONS:internal.py:26 Проверить ответ ошибки: Внутренняя ошибка
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение detail соответствует User with email c0476moralescheyenne@example.org already exists
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему

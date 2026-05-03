@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/d978f813-11b4-4d51-9734-bae3fbfdd133' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjQ2LjA1NzAzNCIsInVzZXJfaWQiOiIwMTBiNjI3Yi1lYTQzLTQzNWEtOTQ3OS03NzBiYTA4MGNjNTYifQ.HHzHtrMqRz5ZmDJCvXa6qAZgxgRqehGg1UfhCOiKz5g' \
+  -H 'content-length: 362' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Degree product professor significant large.","maxScore":50,"minScore":20,"description":"Call through short simple week space.\nIdentify left along. Language fall might fall ten. Throw lose hour.\nAlways tough fear out bill environmental indicate child. Still loss mission defense.","estimatedTime":"fffffffffffffffffffffffffffffffffffffffffffffffffff"}'

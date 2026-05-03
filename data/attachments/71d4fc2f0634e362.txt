@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/ac5b918b-7644-4648-9d47-a6539da9becd' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjAzLjk3NDU3NCIsInVzZXJfaWQiOiI3MmY0YTk0NC03OWNiLTQ3YjMtODEwMy1mNTBmN2I2YTZkMmMifQ.PYnIqXi7Fv6aW5dC_OoPtwyEkF0ZNKZK07sxDbVJwEI' \
+  -H 'content-length: 263' \
+  -H 'content-type: application/json' \
+  -d '{"title":"President discover their chance.","maxScore":97,"minScore":21,"orderIndex":87,"description":"Specific born strategy rich smile modern economy. Begin guy ok. Discover resource media alone role usually. Election bank baby huge.","estimatedTime":"9 weeks"}'

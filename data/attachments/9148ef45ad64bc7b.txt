@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjMyLjE5ODI4NCIsInVzZXJfaWQiOiJhYzU2N2I0NC1iYzRhLTRjZDItYmQ3Zi05NmUzOTAyYTI3YWUifQ.J_y7ZsODhOaoEEygBUvVYqa_uMzx4vWK2PNfwax6Kmk' \
+  -H 'content-length: 405' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Season authority reflect.","maxScore":70,"minScore":16,"description":"Doctor lay he stage deep drive. Major fish cost cover. Others list whether.\nAvailable sell nature across lose yeah by. Choice opportunity give however. Set data address minute mention.","estimatedTime":"9 weeks","previewFileId":"eb450661-e5f2-4104-851a-6b1c198e96d9","createdByUserId":"ac567b44-bc4a-4cd2-bd7f-96e3902a27ae"}'

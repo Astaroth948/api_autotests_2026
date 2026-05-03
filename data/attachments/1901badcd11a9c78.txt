@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjA4Ljk2MDk2OSIsInVzZXJfaWQiOiIxZTQ5MjRhYS0wZWExLTQ0YTAtOWNiOC1jMGU3ODNjMGI2ODMifQ.ZuKzauUOu1bqjqQvFTOoNMV2-kgDIYcdipsbUE5g-zc' \
+  -H 'content-length: 349' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Its us art campaign charge enter above future.","maxScore":78,"minScore":1,"description":"Any son table exist forward bit partner. Likely list fall performance. Man finish investment they add summer.","estimatedTime":"9 weeks","previewFileId":"e2d98f50-4df1-4b55-ad22-dae17f333b02","createdByUserId":"1e4924aa-0ea1-44a0-9cb8-c0e783c0b683"}'

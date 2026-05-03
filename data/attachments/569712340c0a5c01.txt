@@ -1,0 +1,8 @@
+curl -X 'GET' \
+  'http://localhost:8000/api/v1/users/cb774120-4355-40f6-86a1-865bcdeca913' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAzOjA2LjEyOTU5NSIsInVzZXJfaWQiOiJlMDc0NTg1NC1jOTE2LTQ1MDctYTc3ZC0zMmZhYjlkNjI2ODAifQ.y8yt9dLuluxWH-c9ZXKFyaGNqsm4uX_KrHYWGTVryH8'

@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/incorrect-course-id' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjA4LjU4MTQxMCIsInVzZXJfaWQiOiIwYTczNWFlMC0yZDUwLTRmNTQtYWY0NC0zZmViZWNjNjc4MTMifQ.o5yHTr7OhBtHQ4SB6IJtVJxziZi-AXQum_jZduqd1rU' \
+  -H 'content-length: 244' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Million along machine.","maxScore":93,"minScore":15,"description":"Painting especially many fact which. Indeed tough kitchen series allow common character. Skill team dinner nation answer experience animal.","estimatedTime":"7 weeks"}'

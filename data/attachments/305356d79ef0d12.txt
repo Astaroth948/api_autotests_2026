@@ -1,0 +1,15 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос GET на url: http://localhost:8000/api/v1/users/83dc27d5-0d4f-4907-b3e1-0fb0d86156fc
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users/83dc27d5-0d4f-4907-b3e1-0fb0d86156fc
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 200
+[32mINFO    [0m USERS_ASSERTIONS:assertions.py:61 Проверить корректность ответа: Получение пользователя 
+[32mINFO    [0m USERS_ASSERTIONS:assertions.py:44 Проверить пользователя 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 83dc27d5-0d4f-4907-b3e1-0fb0d86156fc
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение email соответствует 1bd9drichmondanthony@example.org
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение lastName соответствует Rogers
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение firstName соответствует Brenda
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение middleName соответствует Brandy
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему

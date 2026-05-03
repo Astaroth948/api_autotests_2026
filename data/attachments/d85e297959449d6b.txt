@@ -1,0 +1,31 @@
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/users
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/authentication/login
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/files
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос POST на url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/courses
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:27 Отправить запрос GET на url: http://localhost:8000/api/v1/courses/2d4b9233-7957-4e2c-b938-08f168f7f36b
+[32mINFO    [0m HTTP_CLIENT:event_hooks.py:36 Получить ответ 200 OK от url: http://localhost:8000/api/v1/courses/2d4b9233-7957-4e2c-b938-08f168f7f36b
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:32 Проверить, что значение статус-кода соответствует 200
+[32mINFO    [0m COURSES_ASSERTIONS:assertions.py:68 Проверить корректность ответа: Получение курса 
+[32mINFO    [0m COURSES_ASSERTIONS:assertions.py:46 Проверить курс 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 2d4b9233-7957-4e2c-b938-08f168f7f36b
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение title соответствует Not main manage ability protect source.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение maxScore соответствует 53
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение minScore соответствует 11
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение description соответствует Couple behind especially ever challenge which. Authority carry perhaps stand. Media partner group garden source.
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение estimatedTime соответствует 5 weeks
+[32mINFO    [0m FILES_ASSERTIONS:assertions.py:43 Проверить файл 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует 11a26428-ce3e-4869-864f-2144128f7bb8
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение url соответствует http://localhost:8000/static/tests/20a55acc-ac0d-4ec9-b9ba-d295a27f4365.png
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение filename соответствует 20a55acc-ac0d-4ec9-b9ba-d295a27f4365.png
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение directory соответствует tests
+[32mINFO    [0m USERS_ASSERTIONS:assertions.py:44 Проверить пользователя 
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение id соответствует cf4fabb6-59d2-443a-8615-7695e756da55
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение email соответствует 7d1c1collinsbrianna@example.org
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение lastName соответствует Bradley
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение firstName соответствует David
+[32mINFO    [0m BASE_ASSERTIONS:assertions.py:48 Проверить, что значение middleName соответствует Bryan
+[32mINFO    [0m SCHEMA_ASSERTIONS:json_schema.py:22 Провалидировать JSON схему

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjQwLjAyMjk2OCIsInVzZXJfaWQiOiI0NTI4M2E4MC01NjBjLTRiMTYtYTk0Yy1mZDhkZjY5NzQyYjYifQ.WW-9-2qCQ6MFAulqAyRxA2N922TFgjkzCOIebKwGAwE' \
+  -H 'content-length: 431' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Side themselves unit player drive those how.","maxScore":69,"minScore":2,"description":"Prove owner trial story evening bank less. Sometimes color food street discover. Cultural leader national heart push support. Policy few join note.\nProve fast run participant better few short.","estimatedTime":"3 weeks","previewFileId":"21f4dd5a-6d00-4fde-b1e9-b59cef6c91a2","createdByUserId":"45283a80-560c-4b16-a94c-fd8df69742b6"}'

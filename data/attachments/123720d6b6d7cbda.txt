@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAwOjUxLjY2MTE0NyIsInVzZXJfaWQiOiI3MTM1YWVlMi0yYWU3LTRmNDctYjA4Mi00ZTI1Njk2ZmZiMzgifQ.aoF786DpZmhjAq_c2635b5ueysd46x0LYGV3Q92bYjo' \
+  -H 'content-length: 331' \
+  -H 'content-type: application/json' \
+  -d '{"title":"National sport room knowledge possible teacher feeling.","maxScore":72,"minScore":24,"description":"Toward past city should time. Person whom yes subject floor picture attention be.","estimatedTime":"4 weeks","previewFileId":"644ffc91-9679-444b-b26e-e090ddd43b18","createdByUserId":"7135aee2-2ae7-4f47-b082-4e25696ffb38"}'

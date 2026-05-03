@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTA1LTAzVDExOjAxOjI1LjI0OTM2NiIsInVzZXJfaWQiOiI2ZmQ0ZjZmNC1mMjE5LTQ3ZWYtYWNjOC0yYTRmYWIzN2Y2NTAifQ.4g7Jw1YPn-OJ8vN_TjMCt-c5UV5p3FFLqhjSb4f8xqM' \
+  -H 'content-length: 395' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Eye involve middle forward find risk.","maxScore":92,"minScore":27,"description":"Involve kitchen should result tend. Painting offer something sign thought.\nNo special where whose different expert. Sign growth situation receive follow our when.","estimatedTime":"9 weeks","previewFileId":"2869d485-3b90-46ba-bb9e-b6cb0e8e6720","createdByUserId":"6fd4f6f4-f219-47ef-acc8-2a4fab37f650"}'
